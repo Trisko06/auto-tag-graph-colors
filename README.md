@@ -3,9 +3,9 @@
 # 🎨 Auto Tag Graph Colors
 
 **Automatic, intelligent color groups for the Obsidian graph view.**
-Zero configuration. Instant results. Beautifully organised.
+No configuration: scan your vault once, and every tag has its color.
 
-*A side project by [**Meetzy Corp FZCO**](https://meetzy.ai) — powered & built by the Meetzy team.*
+*A side project by [Meetzy](https://www.meetzy.ai).*
 
 </div>
 
@@ -114,6 +114,10 @@ All commands are available from the command palette. You can bind any of them to
 
 ## 📦 Installation
 
+### From Obsidian
+
+**Settings → Community plugins → Browse**, then search for *Auto Tag Graph Colors*. Or open its page: [community.obsidian.md/plugins/auto-tag-graph-colors](https://community.obsidian.md/plugins/auto-tag-graph-colors).
+
 ### From source
 
 ```bash
@@ -130,9 +134,6 @@ Then copy `main.js`, `manifest.json` and `styles.css` into:
 ```
 
 Reload Obsidian → **Community Plugins** → enable *Auto Tag Graph Colors*.
-
-### Community Plugin store
-*(Pending review — see the GitHub releases page in the meantime.)*
 
 ---
 
@@ -160,43 +161,15 @@ That tag is probably present in almost every note. Add it to **Excluded tags** i
 Percentile mode is on by default. If one node is *way* more connected than the rest, that's expected — percentile spread is proportional to the number of *distinct* connection counts.
 
 **The color picker in the legend closes when I click it.**
-Fixed in v1.0.x — make sure you're on the latest build.
+Fixed in version 1.0. Make sure you're on the latest build.
 
 Still stuck? Run **"Log graph info to console"** from the command palette, open DevTools (`⌘⌥I`), and share the output.
 
 ---
 
-## 🏢 About Meetzy
+## 🏢 Who makes this
 
-<div align="center">
-
-### **Turn leads into clients. Powered by AI.**
-
-**[meetzy.ai](https://meetzy.ai)** · [Try it free](https://meetzy.me/apply) · [Book a call](https://calendly.com/cassiustristan/meetzy-discovery-call)
-
-</div>
-
-**Meetzy** is the AI-native operating system for small businesses that want their marketing to actually turn into revenue.
-
-We built it because founders and small teams don't need another disconnected tool — they need **one clear flow** from first touch to closed deal:
-
-| | |
-|---|---|
-| 🎯 **Marketing OS** | AI-powered social media, email campaigns, audience targeting — content that attracts qualified leads on autopilot |
-| 💼 **Sales OS & CRM** | Unified pipeline, deal tracking, AI-guided follow-ups, forecasting — every lead moves toward closing |
-| 🎨 **AI Content Studio** | Generate images, videos, webpages, presentations — instantly, on-brand |
-| ⚙️ **Workflow Automation** | One logic layer connecting marketing, content, and sales. Everything talks to everything |
-| 🤖 **John — Your AI Sales Employee** | Autonomous prospecting, qualification, follow-up, and closing — with messages that actually feel human |
-
-**Save up to 92% vs. traditional stacks.** Starting at **€29/month.**
-
-> *"Meetzy helped me finally connect content, social media, and follow-ups in one place. Instead of juggling tools, I now have a clear flow from posting to conversations."* — Amine B.
-
-> *"Before, some leads just slipped through. Now it's clearer who we should reach out to and when. It gives structure without feeling like a complicated CRM."* — Cyril C.
-
-We build tools for teams who want to move fast, stay lean, and grow without adding chaos. This Obsidian plugin is a small gift back to the knowledge-worker community that inspires everything we do.
-
-**Curious?** → [meetzy.ai](https://meetzy.ai)
+[Meetzy](https://www.meetzy.ai), a sales CRM for small teams that keeps email, WhatsApp and calls beside each customer. The plugin is a side project. It is free, it needs no account and it sends nothing anywhere: everything stays in your vault.
 
 ---
 
@@ -208,10 +181,10 @@ Issues, feature requests, and PRs are welcome. Please open an issue first for la
 
 ## 📄 License
 
-MIT © [Meetzy Corp FZCO](https://meetzy.ai)
+MIT © [Meetzy Corp FZCO](https://www.meetzy.ai)
 
 <div align="center">
 
-Made with ❤️ by the [Meetzy](https://meetzy.ai) team · Dubai, UAE
+Made with ❤️ by the [Meetzy](https://www.meetzy.ai) team · Dubai, UAE
 
 </div>
